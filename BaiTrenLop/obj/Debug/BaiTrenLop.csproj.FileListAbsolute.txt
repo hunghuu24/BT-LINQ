@@ -1,0 +1,7 @@
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\BaiTrenLop\bin\Debug\BaiTrenLop.exe.config
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\BaiTrenLop\bin\Debug\BaiTrenLop.exe
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\BaiTrenLop\bin\Debug\BaiTrenLop.pdb
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\BaiTrenLop\obj\Debug\BaiTrenLop.csproj.AssemblyReference.cache
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\BaiTrenLop\obj\Debug\BaiTrenLop.csproj.CoreCompileInputs.cache
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\BaiTrenLop\obj\Debug\BaiTrenLop.exe
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\BaiTrenLop\obj\Debug\BaiTrenLop.pdb
