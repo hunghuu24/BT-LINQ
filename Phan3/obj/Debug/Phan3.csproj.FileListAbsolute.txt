@@ -1,0 +1,7 @@
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\Phan3\obj\Debug\Phan3.csproj.AssemblyReference.cache
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\Phan3\obj\Debug\Phan3.csproj.CoreCompileInputs.cache
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\Phan3\bin\Debug\Phan3.exe.config
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\Phan3\bin\Debug\Phan3.exe
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\Phan3\bin\Debug\Phan3.pdb
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\Phan3\obj\Debug\Phan3.exe
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\Phan3\obj\Debug\Phan3.pdb
