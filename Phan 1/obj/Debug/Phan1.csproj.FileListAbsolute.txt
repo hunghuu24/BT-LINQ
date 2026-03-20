@@ -1,0 +1,7 @@
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\LINQ\bin\Debug\LINQ.exe.config
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\LINQ\bin\Debug\LINQ.exe
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\LINQ\bin\Debug\LINQ.pdb
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\LINQ\obj\Debug\Phan1.csproj.AssemblyReference.cache
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\LINQ\obj\Debug\Phan1.csproj.CoreCompileInputs.cache
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\LINQ\obj\Debug\LINQ.exe
+C:\Users\HUU HUNG\OneDrive\Máy tính\tu hoc\LINQ\LINQ\obj\Debug\LINQ.pdb
